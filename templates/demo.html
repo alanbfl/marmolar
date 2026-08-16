@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Marmolar - Transformamos espacios, construimos historias</title>
+    <link rel="icon" href="marmolar_logo.jpg" />
+    <link rel="apple-touch-icon" href="marmolar_logo.jpg" />
+    <meta name="description"
+        content="Especialistas en suministro, corte, transformación e instalación de mármol, granito, cuarcitas, cuarzo, piedra tecnológica y piedra natural en Querétaro.">
+
+    <!-- Google Fonts -->
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap">
+
+    <!-- Theme stylesheet -->
+    <link rel="stylesheet" href="assets/css/main.css">
+</head>
+
+<body class="home">
+    <div id="page" class="site">
+        <a class="skip-link screen-reader-text" href="#primary" style="display:none;">Saltar al contenido</a>
+
+        <header id="masthead" class="site-header">
+            <div class="header-container">
+                <div class="site-branding">
+                    <a href="#" rel="home">
+                        <img src="marmolar_logo.jpg" alt="Marmolar"
+                            style="height: 60px; width: auto; mix-blend-mode: screen;">
+                    </a>
+                </div>
+
+                <nav id="site-navigation" class="main-navigation">
+                    <button class="menu-toggle" aria-controls="primary-menu" aria-expanded="false">Menú</button>
+                    <ul id="primary-menu" class="nav-menu">
+                        <li><a href="#servicios" data-i18n="menu_servicios">Servicios</a></li>
+                        <li><a href="#materiales" data-i18n="menu_materiales">Materiales</a></li>
+                        <li><a href="#contacto" data-i18n="menu_contacto">Contacto</a></li>
+                        <li class="lang-switcher" style="display: flex; gap: 5px; align-items: center;">
+                            <a href="#" onclick="switchLang('es'); return false;" id="lang-es" style="font-weight:600; color:var(--color-primary);">ES</a> 
+                            <span style="opacity:0.6;">|</span> 
+                            <a href="#" onclick="switchLang('en'); return false;" id="lang-en" style="opacity:0.6;">EN</a>
+                        </li>
+                    </ul>
+                </nav>
+
+                <div class="header-actions">
+                    <a href="#contacto" class="btn btn-primary" data-i18n="cotizar_btn">Cotizar Proyecto</a>
+                </div>
+            </div>
+        </header>
+
+        <main id="primary" class="site-main">
+
+            <!-- Hero Section -->
+            <section class="hero-section">
+                <div class="hero-overlay"></div>
+                <div class="hero-content">
+                    <h2 class="hero-title" data-i18n="hero_title">Diseño, transformación e instalación para proyectos exclusivos y de alto nivel.</h2>
+                    <a href="#contacto" class="btn btn-primary btn-large" data-i18n="cotizar_btn">Cotizar Proyecto</a>
+                    <a href="#servicios" class="btn btn-outline btn-large" data-i18n="nuestros_servicios_btn">Nuestros Servicios</a>
+                </div>
+            </section>
+
+            <!-- Services Section -->
+            <section id="servicios" class="services-section section-padding">
+                <div class="container">
+                    <div class="section-header text-center">
+                        <h2 data-i18n="servicios_title">Nuestros Servicios</h2>
+                        <p data-i18n="servicios_desc">Expertos en transformación de superficies con precisión y calidad inigualable.</p>
+                    </div>
+                    <div class="services-grid">
+                        <div class="service-card">
+                            <img src="suministro.png" alt="Suministro" class="service-img">
+                            <h3 data-i18n="serv_suministro">Suministro</h3>
+                            <p data-i18n="serv_suministro_desc">Contamos con un amplio catálogo de las mejores placas de piedra natural y sintética a nivel mundial.</p>
+                        </div>
+                        <div class="service-card">
+                            <img src="transformacion.png" alt="Transformación" class="service-img">
+                            <h3 data-i18n="serv_transformacion">Transformación</h3>
+                            <p data-i18n="serv_transformacion_desc">Especialistas en corte de granito, natural y tecnológica, mármol y cuarcitas. Utilizamos tecnología de punta para cortes exactos.</p>
+                        </div>
+                        <div class="service-card">
+                            <img src="instalacion.png" alt="Instalación Profesional" class="service-img">
+                            <h3 data-i18n="serv_instalacion">Instalación Profesional</h3>
+                            <p data-i18n="serv_instalacion_desc">Nuestro equipo de expertos asegura una instalación impecable en cocinas, baños, fachadas y pisos.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Materials Section -->
+            <section id="materiales" class="materials-section section-padding bg-light">
+                <div class="container">
+                    <div class="section-header text-center">
+                        <h2 data-i18n="materiales_title">Materiales Premium</h2>
+                        <p data-i18n="materiales_desc">Trabajamos con las mejores marcas y piedras naturales del mercado.</p>
+                    </div>
+                    <div class="materials-grid">
+                        <div class="material-card">
+                            <h3 data-i18n="mat_marmol">Mármol</h3>
+                            <p data-i18n="mat_marmol_desc">Elegancia clásica y atemporal para pisos, baños y recubrimientos.</p>
+                        </div>
+                        <div class="material-card">
+                            <h3 data-i18n="mat_granito">Granito</h3>
+                            <p data-i18n="mat_granito_desc">Resistencia extrema y belleza natural, ideal para barras de cocina.</p>
+                        </div>
+                        <div class="material-card">
+                            <h3 data-i18n="mat_cuarcitas">Cuarcitas</h3>
+                            <p data-i18n="mat_cuarcitas_desc">Máxima durabilidad con vetas y colores exóticos, uniendo belleza y resistencia inigualable.</p>
+                        </div>
+                        <div class="material-card">
+                            <h3 data-i18n="mat_cuarzo">Cuarzo</h3>
+                            <p data-i18n="mat_cuarzo_desc">Superficies no porosas, higiénicas y con diseños vanguardistas.</p>
+                        </div>
+                        <div class="material-card">
+                            <h3 data-i18n="mat_tecnologica">Piedra tecnológica</h3>
+                            <p data-i18n="mat_tecnologica_desc">Superficies ultracompactas de alta resistencia, perfectas para interiores y exteriores.</p>
+                        </div>
+                        <div class="material-card">
+                            <h3 data-i18n="mat_natural">Piedra natural</h3>
+                            <p data-i18n="mat_natural_desc">Materiales nobles y atemporales con texturas y diseños únicos creados por la naturaleza.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CTA / Contact Section -->
+            <section id="contacto" class="contact-section section-padding">
+                <div class="container">
+                    <div class="contact-wrapper">
+                        <div class="contact-info">
+                            <h2 data-i18n="contacto_title">Inicia tu proyecto en 3 pasos</h2>
+                            <p data-i18n="contacto_desc">Construyamos algo extraordinario. Completa este breve formulario y prepararemos una propuesta a tu medida.</p>
+
+                            <div class="contact-details">
+                                <p><strong data-i18n="ubicacion">Ubicación:</strong> Querétaro, Qro. México</p>
+                                <p><strong data-i18n="email_label">Email:</strong> contacto@marmolar.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-form">
+                            <form action="#" method="post" class="multi-step-form"
+                                onsubmit="event.preventDefault(); alert('Este es el Cotizador Multi-Step de demostración. Los correos se enviarán desde WordPress en la versión final.');">
+                                <input type="hidden" name="space" id="step-1-value" value="">
+                                <input type="hidden" name="material" id="step-2-value" value="">
+                                
+                                <!-- Step Indicator -->
+                                <div class="step-indicator">
+                                    <div class="step active">1</div>
+                                    <div class="step">2</div>
+                                    <div class="step">3</div>
+                                </div>
+
+                                <!-- Step 1: Space -->
+                                <div class="step-panel active" id="step-1">
+                                    <h3 class="step-title" data-i18n="step_1_title">¿Qué vas a transformar?</h3>
+                                    <div class="option-grid">
+                                        <div class="option-card" data-value="Cocina">
+                                            <span class="option-card-title" data-i18n="opt_cocina">Cocina</span>
+                                        </div>
+                                        <div class="option-card" data-value="Baño">
+                                            <span class="option-card-title" data-i18n="opt_bano">Baño</span>
+                                        </div>
+                                        <div class="option-card" data-value="Pisos">
+                                            <span class="option-card-title" data-i18n="opt_pisos">Pisos / Escaleras</span>
+                                        </div>
+                                        <div class="option-card" data-value="Fachada">
+                                            <span class="option-card-title" data-i18n="opt_fachada">Fachada</span>
+                                        </div>
+                                        <div class="option-card" data-value="Exterior">
+                                            <span class="option-card-title" data-i18n="opt_exterior">Exterior</span>
+                                        </div>
+                                        <div class="option-card" data-value="Otro">
+                                            <span class="option-card-title" data-i18n="opt_otro">Otro</span>
+                                        </div>
+                                    </div>
+                                    <p class="alert-message" data-i18n="alert_selection">Por favor, selecciona una opción para continuar.</p>
+                                    <div class="step-actions center-btn">
+                                        <button type="button" class="btn btn-primary" onclick="nextStep(1)" data-i18n="btn_next">Siguiente Paso</button>
+                                    </div>
+                                </div>
+
+                                <!-- Step 2: Material -->
+                                <div class="step-panel" id="step-2">
+                                    <h3 class="step-title" data-i18n="step_2_title">Elige tu material ideal</h3>
+                                    <div class="option-grid">
+                                        <div class="option-card" data-value="Granito">
+                                            <span class="option-card-title" data-i18n="mat_granito">Granito</span>
+                                        </div>
+                                        <div class="option-card" data-value="Mármol">
+                                            <span class="option-card-title" data-i18n="mat_marmol">Mármol</span>
+                                        </div>
+                                        <div class="option-card" data-value="Cuarzo">
+                                            <span class="option-card-title" data-i18n="mat_cuarzo">Cuarzo</span>
+                                        </div>
+                                        <div class="option-card" data-value="Piedra Sinterizada">
+                                            <span class="option-card-title" data-i18n="mat_sinterizada">Piedra Sinterizada</span>
+                                        </div>
+                                        <div class="option-card" data-value="Cuarcita">
+                                            <span class="option-card-title" data-i18n="mat_cuarcita">Cuarcita</span>
+                                        </div>
+                                        <div class="option-card" data-value="Asesoria">
+                                            <span class="option-card-title" data-i18n="mat_asesoria">Aún no sé</span>
+                                        </div>
+                                    </div>
+                                    <p class="alert-message" data-i18n="alert_selection">Por favor, selecciona una opción para continuar.</p>
+                                    <div class="step-actions">
+                                        <button type="button" class="btn btn-outline" onclick="prevStep(2)" data-i18n="btn_prev">Atrás</button>
+                                        <button type="button" class="btn btn-primary" onclick="nextStep(2)" data-i18n="btn_next">Siguiente Paso</button>
+                                    </div>
+                                </div>
+
+                                <!-- Step 3: Contact Details -->
+                                <div class="step-panel" id="step-3">
+                                    <h3 class="step-title" data-i18n="step_3_title">Agendemos una revisión</h3>
+                                    <p class="step-subtitle" data-i18n="step_3_subtitle">Déjanos tus datos para ponernos en contacto y revisar los detalles o medidas exactas de tu proyecto.</p>
+                                    
+                                    <div class="form-group">
+                                        <label for="name" data-i18n="form_name">Nombre Completo</label>
+                                        <input type="text" id="name" name="name" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="email" data-i18n="form_email">Correo Electrónico</label>
+                                        <input type="email" id="email" name="email" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="phone" data-i18n="form_phone">Teléfono</label>
+                                        <input type="tel" id="phone" name="phone" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="message" data-i18n="form_message">Detalles / Enfoque del Proyecto</label>
+                                        <textarea id="message" name="message" rows="3" required></textarea>
+                                    </div>
+                                    <div class="step-actions">
+                                        <button type="button" class="btn btn-outline" onclick="prevStep(3)" data-i18n="btn_prev">Atrás</button>
+                                        <button type="submit" class="btn btn-primary" data-i18n="form_submit">Solicitar Cotización</button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <footer id="colophon" class="site-footer">
+            <div class="footer-container">
+                <div class="footer-widget">
+                    <h3 class="widget-title" data-i18n="footer_about_title">Marmolar</h3>
+                    <p data-i18n="footer_about_desc">Especialistas en suministro, corte e instalación de superficies premium en Querétaro. Calidad y precisión en cada proyecto.</p>
+                </div>
+
+                <div class="footer-widget">
+                    <h3 class="widget-title" data-i18n="menu_servicios">Servicios</h3>
+                    <ul>
+                        <li><a href="#" data-i18n="footer_servicios_1">Suministro de Materiales</a></li>
+                        <li><a href="#" data-i18n="footer_servicios_2">Corte y Transformación</a></li>
+                        <li><a href="#" data-i18n="footer_servicios_3">Instalación Profesional</a></li>
+                        <li><a href="#" data-i18n="footer_servicios_4">Asesoría en Proyectos</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-widget">
+                    <h3 class="widget-title" data-i18n="menu_materiales">Materiales</h3>
+                    <ul>
+                        <li><a href="#" data-i18n="mat_marmol">Mármol</a></li>
+                        <li><a href="#" data-i18n="mat_granito">Granito</a></li>
+                        <li><a href="#" data-i18n="mat_cuarcitas">Cuarcitas</a></li>
+                        <li><a href="#" data-i18n="mat_cuarzo">Cuarzo</a></li>
+                        <li><a href="#" data-i18n="mat_tecnologica">Piedra tecnológica</a></li>
+                        <li><a href="#" data-i18n="mat_natural">Piedra natural</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-widget">
+                    <h3 class="widget-title" data-i18n="menu_contacto">Contacto</h3>
+                    <p>📍 Querétaro, Qro. México</p>
+                    <p>✉️ <a href="mailto:contacto@marmolar.com">contacto@marmolar.com</a></p>
+                </div>
+            </div>
+
+            <div class="site-info">
+                <p>&copy; 2024 Marmolar. <span data-i18n="derechos">Todos los derechos reservados.</span></p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+    <script>
+    const translations = {
+        'menu_servicios': { 'es': 'Servicios', 'en': 'Services' },
+        'menu_materiales': { 'es': 'Materiales', 'en': 'Materials' },
+        'menu_contacto': { 'es': 'Contacto', 'en': 'Contact' },
+        'cotizar_btn': { 'es': 'Cotizar Proyecto', 'en': 'Request Quote' },
+        'hero_title': {
+            'es': 'Diseño, transformación e instalación para proyectos exclusivos y de alto nivel.',
+            'en': 'Design, fabrication, and installation for exclusive and high-end projects.'
+        },
+        'nuestros_servicios_btn': { 'es': 'Nuestros Servicios', 'en': 'Our Services' },
+        'servicios_title': { 'es': 'Nuestros Servicios', 'en': 'Our Services' },
+        'servicios_desc': { 'es': 'Expertos en transformación de superficies con precisión y calidad inigualable.', 'en': 'Experts in surface fabrication with unmatched precision and quality.' },
+        'serv_suministro': { 'es': 'Suministro', 'en': 'Supply' },
+        'serv_suministro_desc': { 'es': 'Contamos con un amplio catálogo de las mejores placas de piedra natural y sintética a nivel mundial.', 'en': 'We offer a wide catalog of the best natural and engineered stone slabs worldwide.' },
+        'serv_transformacion': { 'es': 'Transformación', 'en': 'Fabrication' },
+        'serv_transformacion_desc': { 'es': 'Especialistas en corte de granito, natural y tecnológica, mármol y cuarcitas. Utilizamos tecnología de punta para cortes exactos.', 'en': 'Specialists in cutting granite, natural and technological stone, marble, and quartzites. We use cutting-edge technology for exact cuts.' },
+        'serv_instalacion': { 'es': 'Instalación Profesional', 'en': 'Professional Installation' },
+        'serv_instalacion_desc': { 'es': 'Nuestro equipo de expertos asegura una instalación impecable en cocinas, baños, fachadas y pisos.', 'en': 'Our team of experts ensures flawless installation in kitchens, bathrooms, facades, and floors.' },
+        'materiales_title': { 'es': 'Materiales Premium', 'en': 'Premium Materials' },
+        'materiales_desc': { 'es': 'Trabajamos con las mejores marcas y piedras naturales del mercado.', 'en': 'We work with the best brands and natural stones on the market.' },
+        'mat_marmol': { 'es': 'Mármol', 'en': 'Marble' },
+        'mat_marmol_desc': { 'es': 'Elegancia clásica y atemporal para pisos, baños y recubrimientos.', 'en': 'Classic and timeless elegance for floors, bathrooms, and cladding.' },
+        'mat_granito': { 'es': 'Granito', 'en': 'Granite' },
+        'mat_granito_desc': { 'es': 'Resistencia extrema y belleza natural, ideal para barras de cocina.', 'en': 'Extreme resistance and natural beauty, ideal for kitchen countertops.' },
+        'mat_cuarcitas': { 'es': 'Cuarcitas', 'en': 'Quartzite' },
+        'mat_cuarcitas_desc': { 'es': 'Máxima durabilidad con vetas y colores exóticos, uniendo belleza y resistencia inigualable.', 'en': 'Maximum durability with exotic veins and colors, uniting beauty and unmatched resistance.' },
+        'mat_cuarzo': { 'es': 'Cuarzo', 'en': 'Quartz' },
+        'mat_cuarzo_desc': { 'es': 'Superficies no porosas, higiénicas y con diseños vanguardistas.', 'en': 'Non-porous, hygienic surfaces with avant-garde designs.' },
+        'mat_tecnologica': { 'es': 'Piedra tecnológica', 'en': 'Sintered Stone' },
+        'mat_tecnologica_desc': { 'es': 'Superficies ultracompactas de alta resistencia, perfectas para interiores y exteriores.', 'en': 'Ultra-compact and sintered high-resistance surfaces, perfect for indoor and outdoor use.' },
+        'mat_natural': { 'es': 'Piedra natural', 'en': 'Natural Stone' },
+        'mat_natural_desc': { 'es': 'Materiales nobles y atemporales con texturas y diseños únicos creados por la naturaleza.', 'en': 'Noble and timeless materials with unique textures and designs created by nature.' },
+        'contacto_title': { 'es': 'Inicia tu proyecto en 3 pasos', 'en': 'Start your project in 3 steps' },
+        'contacto_desc': { 'es': 'Construyamos algo extraordinario. Completa este breve formulario y prepararemos una propuesta a tu medida.', 'en': 'Let\'s build something extraordinary. Complete this short form and we will prepare a custom proposal for you.' },
+        'ubicacion': { 'es': 'Ubicación:', 'en': 'Location:' },
+        'telefono': { 'es': 'Teléfono:', 'en': 'Phone:' },
+        'email_label': { 'es': 'Email:', 'en': 'Email:' },
+        'form_title': { 'es': 'Envíanos un mensaje', 'en': 'Send us a message' },
+        
+        'step_1_title': { 'es': '¿Qué vas a transformar?', 'en': 'What are you transforming?' },
+        'step_2_title': { 'es': 'Elige tu material ideal', 'en': 'Choose your ideal material' },
+        'step_3_title': { 'es': 'Agendemos una revisión', 'en': 'Let\'s schedule a review' },
+        'step_3_subtitle': { 'es': 'Déjanos tus datos para ponernos en contacto y revisar los detalles o medidas exactas de tu proyecto.', 'en': 'Leave your details so we can get in touch and review the exact measurements or details of your project.' },
+        
+        'opt_cocina': { 'es': 'Cocina', 'en': 'Kitchen' },
+        'opt_bano': { 'es': 'Baño', 'en': 'Bathroom' },
+        'opt_pisos': { 'es': 'Pisos / Escaleras', 'en': 'Floors / Stairs' },
+        'opt_fachada': { 'es': 'Fachada', 'en': 'Facade' },
+        'opt_exterior': { 'es': 'Exterior', 'en': 'Outdoor' },
+        'opt_otro': { 'es': 'Otro', 'en': 'Other' },
+        
+        'mat_sinterizada': { 'es': 'Piedra Sinterizada', 'en': 'Sintered Stone' },
+        'mat_cuarcita': { 'es': 'Cuarcita', 'en': 'Quartzite' },
+        'mat_asesoria': { 'es': 'Aún no sé, necesito asesoría', 'en': 'I don\'t know yet, I need advice' },
+        
+        'btn_next': { 'es': 'Siguiente Paso', 'en': 'Next Step' },
+        'btn_prev': { 'es': 'Atrás', 'en': 'Back' },
+        'alert_selection': { 'es': 'Por favor, selecciona una opción para continuar.', 'en': 'Please select an option to continue.' },
+
+        'form_name': { 'es': 'Nombre Completo', 'en': 'Full Name' },
+        'form_email': { 'es': 'Correo Electrónico', 'en': 'Email Address' },
+        'form_phone': { 'es': 'Teléfono', 'en': 'Phone' },
+        'form_message': { 'es': 'Detalles / Enfoque del Proyecto', 'en': 'Details / Project Vision' },
+        'form_submit': { 'es': 'Solicitar Contacto y Revisión', 'en': 'Request Contact and Review' },
+        
+        'footer_about_title': { 'es': 'Marmolar', 'en': 'Marmolar' },
+        'footer_about_desc': { 'es': 'Especialistas en suministro, corte e instalación de superficies premium en Querétaro. Calidad y precisión en cada proyecto.', 'en': 'Specialists in supply, fabrication, and installation of premium surfaces in Queretaro. Quality and precision in every project.' },
+        'footer_servicios_1': { 'es': 'Suministro de Materiales', 'en': 'Material Supply' },
+        'footer_servicios_2': { 'es': 'Corte y Transformación', 'en': 'Fabrication & Cutting' },
+        'footer_servicios_3': { 'es': 'Instalación Profesional', 'en': 'Professional Installation' },
+        'footer_servicios_4': { 'es': 'Asesoría en Proyectos', 'en': 'Project Consulting' },
+        'derechos': { 'es': 'Todos los derechos reservados.', 'en': 'All rights reserved.' }
+    };
+
+    function switchLang(lang) {
+        document.querySelectorAll('[data-i18n]').forEach(el => {
+            const key = el.getAttribute('data-i18n');
+            if (translations[key] && translations[key][lang]) {
+                el.innerText = translations[key][lang];
+            }
+        });
+        
+        // Update language switcher styling
+        if (lang === 'en') {
+            document.getElementById('lang-en').style.fontWeight = '600';
+            document.getElementById('lang-en').style.color = 'var(--color-primary)';
+            document.getElementById('lang-en').style.opacity = '1';
+            
+            document.getElementById('lang-es').style.fontWeight = 'normal';
+            document.getElementById('lang-es').style.color = '';
+            document.getElementById('lang-es').style.opacity = '0.6';
+        } else {
+            document.getElementById('lang-es').style.fontWeight = '600';
+            document.getElementById('lang-es').style.color = 'var(--color-primary)';
+            document.getElementById('lang-es').style.opacity = '1';
+            
+            document.getElementById('lang-en').style.fontWeight = 'normal';
+            document.getElementById('lang-en').style.color = '';
+            document.getElementById('lang-en').style.opacity = '0.6';
+        }
+    }
+    </script>
+</body>
+</html>
