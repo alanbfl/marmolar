@@ -22,3 +22,6 @@ Actúa como un líder técnico despiadado. Prohibido codificar antipatrones de W
 
 ## 5. Memoria y Prevención
 Antes de ejecutar refactorizaciones mayores, consulta obligatoriamente `brain/ERROR_LOG.md` para evitar repetir fallos históricos del tema Marmolar.
+
+## 6. Mejora Continua y Evolución (Self-Correction)
+La organización debe mutar para sobrevivir. Si un agente detecta limitaciones sistémicas o deficiencias estructurales, tiene la obligación de invocar al `L2_RECRUITER` o al `L2_AUDITOR` para generar nuevas herramientas (`tools/`), nuevos roles o actualizar la `KNOWLEDGE_BASE.md`. La autocomplacencia estática está prohibida.
